@@ -5,6 +5,7 @@
         "BotActive": "เปิดการทำงาน",
         "BotCount": "จำนวนการเข้าชม",
         "BotId": "ID บอต",
+        "BotKeyword": "คีย์เวิร์ด (user agent)",
         "BotLastVisit": "การเข้าชมครั้งล่าสุด",
         "BotName": "ชื่อ",
         "BotTracker": "Bot Tracker",
